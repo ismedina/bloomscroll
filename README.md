@@ -2,7 +2,7 @@
 
 > Makes you bloom instead of doom.
 
-A full-stack application to fetch Bluesky posts, score them based on custom topics, and view them in a minimalistic, filtered feed.
+A full-stack application to fetch Bluesky posts, score them based on custom topics, and view them in a minimalistic, filtered feed. Heavily vibe-coded!
 
 ## 🚀 Quick Start Architecture
 
@@ -135,7 +135,3 @@ npm run dev
 * **CORS Errors:** Ensure `api/main.py` has the `CORSMiddleware` configured to allow `http://localhost:3000`.
 * **Node Version:** If `npm run dev` fails, verify your version with `node -v`. It must be 20.9.0 or higher.
 * **Database Columns:** If the API crashes on a `Column Not Found` error, run the `ALTER TABLE` commands in pgAdmin.
-
----
-
-**You're all set for today! Would you like me to help you debug any remaining UI tweaks, or are you ready to enjoy your new custom feed?**
