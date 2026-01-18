@@ -42,8 +42,6 @@ It is recommended to use the same virtual environment for both Python components
 ```bash
 # From the root directory
 cd service
-python -m venv venv
-source venv/bin/activate
 pip install -r requirements.txt
 # Also install API requirements
 pip install fastapi uvicorn sqlalchemy psycopg2-binary
@@ -94,7 +92,6 @@ This pulls new posts from Bluesky every 30 minutes.
 
 ```bash
 cd service
-source venv/bin/activate
 python main.py
 
 ```
@@ -104,9 +101,7 @@ python main.py
 This serves the data to your web browser.
 
 ```bash
-cd api
-source ../service/venv/bin/activate
-uvicorn main:app --reload --port 8000
+uvicorn api.main:app --reload --port 8000
 
 ```
 
