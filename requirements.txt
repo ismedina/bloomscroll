@@ -1,0 +1,7 @@
+atproto
+psycopg2-binary
+python-dotenv
+apscheduler
+sqlalchemy
+fastapi
+uvicorn
